@@ -16,3 +16,4 @@ For more complex operations, the python script commandline.py must be used while
 
 ## Building the key
 Refer to the following drawing to build the key. Then flash it with the given driver (e. g. using ISP).
+![Diagram](https://github.com/clsergent/USBKeychain/blob/master/Images/Diagram.jpg)
