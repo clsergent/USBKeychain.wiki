@@ -1,5 +1,3 @@
-# Building the key
-
 ## Overview
 The key is based on an Atmel Attiny85 microcontroller. It is very inexpensive (~1€) and can be easily found. Some basic components must be added to allow the chip to communicate via USB.
 
