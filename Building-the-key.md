@@ -20,4 +20,4 @@ Refer to the following drawing to build the key.
 ![Diagram](https://github.com/clsergent/USBKeychain/blob/master/Images/Diagram.jpg)
 
 ## Casing
-Use the 3D files to print an enclosure for the key to complete the building.
+Use the [3D files](https://github.com/clsergent/USBKeychain/blob/master/3D) to print an enclosure for the key to complete the building.
