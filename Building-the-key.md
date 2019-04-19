@@ -14,10 +14,18 @@ The key is based on an Atmel Attiny85 microcontroller. It is very inexpensive (~
 * 1 standard LED (optional)
 * 1 board for soldering (e. g. a prototype board)
 
-## Drawing
+## Soldering
 Refer to the following drawing to build the key.
 
 ![Diagram](https://github.com/clsergent/USBKeychain/blob/master/Images/Diagram.jpg)
 
+The following images can be used as an exemple of how to solder the components. Pay attention to the fact that because of a lack of 68Ωhm resistors, two resistors have been connected in series instead.
+
+![Soldering front](https://github.com/clsergent/USBKeychain/blob/master/Images/Soldering_front.jpg)
+![Soldering back](https://github.com/clsergent/USBKeychain/blob/master/Images/Soldering_back.jpg)
+
 ## Casing
-Use the [3D files](https://github.com/clsergent/USBKeychain/blob/master/3D) to print an enclosure for the key to complete the building.
+Use the [3D files](https://github.com/clsergent/USBKeychain/blob/master/3D) to print an enclosure for the key to complete the building. The printing should look like on the following picture :
+
+![Front case](https://github.com/clsergent/USBKeychain/blob/master/Images/Case_front.jpg)
+
