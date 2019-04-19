@@ -1,7 +1,7 @@
 # Building the key
 
 ## Overview
-The key is based on a Atmel Attiny85 microcontroller. It's very inexpensive (~1€) and can be easily found. Some basic components must be added to allow the chip to communicate via USB.
+The key is based on an Atmel Attiny85 microcontroller. It is very inexpensive (~1€) and can be easily found. Some basic components must be added to allow the chip to communicate via USB.
 
 ## Components
 * 1 Atmel Attiny85 chip
@@ -18,3 +18,6 @@ The key is based on a Atmel Attiny85 microcontroller. It's very inexpensive (~1�
 Refer to the following drawing to build the key.
 
 ![Diagram](https://github.com/clsergent/USBKeychain/blob/master/Images/Diagram.jpg)
+
+## Casing
+Use the 3D files to print an enclosure for the key to complete the building.
