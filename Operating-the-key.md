@@ -6,9 +6,7 @@ The key's push button can be used for two operations :
 **Caution : The key mimics an USB keyboard. This means that the password will be typed IN PLAIN TEXT in the text box which has the focus, in the same way as if you were typing it.**
 
 # Using commandline
-The key can be controlled through a [python script](https://github.com/clsergent/USBKeychain/blob/master/control/command.py).
-
-Use python3 to execute this script : `python3 command.py [argument]`
+The key can be controlled through a [python script](https://github.com/clsergent/USBKeychain/blob/master/control/command.py). Use python3 to execute it : `python3 command.py [argument]`
 
 The following arguments can be passed :
 * `-h` : display a help message and exit.
