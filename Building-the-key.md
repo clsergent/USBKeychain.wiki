@@ -23,7 +23,10 @@ The following images can be used as an exemple of how to solder the components. 
 ![Soldering back](https://github.com/clsergent/USBKeychain/blob/master/Images/Soldering_back.jpg)
 
 ## Casing
-Use the [3D files](https://github.com/clsergent/USBKeychain/blob/master/3D) to print an enclosure for the key to complete the building. The printing should look like on the following picture :
+Use the [3D files](https://github.com/clsergent/USBKeychain/blob/master/3D) to print an enclosure for the key to complete the building.
+The [case](https://github.com/clsergent/USBKeychain/blob/master/3D/USBKeychain_case.stl)
+and the [lid](https://github.com/clsergent/USBKeychain/blob/master/3D/USBKeychain_lid.stl)
+can be printed out of PLA/ABS.
+If you're looking for a better protection, you can add a [sheath](https://github.com/clsergent/USBKeychain/blob/master/3D/USBKeychain_sheath.stl) which should be printed out of a flexible filament like TPU.
 
 ![Front case](https://github.com/clsergent/USBKeychain/blob/master/Images/Case_front.jpg)
-
