@@ -1,9 +1,9 @@
 # Using the button
 The key's push button can be used for two operations :
-* a short press allows the key to type the stored password. The status LED blinks.
-* a long press (5 seconds) delete the stored password. The status LED turns off.
+* a short press : the stored password is typed. The status LED blinks.
+* a long press (5 seconds) : the stored password is deleted. The status LED turns off.
 
-**Caution : The key mimics an USB keyboard. This means that the password will be typed IN PLAIN TEXT in the text box which has the focus, in the same way as if you were typing it.**
+**Caution : The key mimics an USB keyboard. This means that the password will be typed IN PLAIN TEXT, as if you were typing it.**
 
 # Using commandline
 The key can be controlled through a [python script](https://github.com/clsergent/USBKeychain/blob/master/control/command.py). Use python3 to execute it : `python3 command.py [argument]`
