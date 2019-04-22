@@ -7,6 +7,8 @@ USBKeychain is an USB key designed to generate, store, type and delete a passwor
 * [User-guide](https://github.com/clsergent/USBKeychain/wiki/User-guide)
 
 ## Credits
+USBKeychain is released under the GNU GPLv3 licence.
+
 This key has been inspired by this project : https://codeandlife.com/2012/03/03/diy-usb-password-generator/
 
 It makes an extensive use of the library V-USB distributed here (under GNU GPL2 or GPL3) : http://www.obdev.at/vusb/ 
