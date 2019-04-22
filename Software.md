@@ -25,7 +25,7 @@ While in the [firmware](https://github.com/clsergent/USBKeychain/tree/master/fir
 
 While in the [firmware](https://github.com/clsergent/USBKeychain/tree/master/firmware) folder, call `make flash`.
 
-## Set fuses
+## Fuses
 
 **Caution : improper fuses settings can brick your chip.**
 
