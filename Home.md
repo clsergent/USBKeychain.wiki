@@ -1,8 +1,7 @@
 ## Purpose
-The USB key has been designed to generate, store, type and delete a password using an unexpensive Atmel Attiny85 chip. It mimics the behavior of an USB keyboard, which makes it (almost) universal and driverless.
+USBKeychain is an USB key designed to generate, store, type and delete a password using an unexpensive Atmel Attiny85 chip. It mimics the behavior of an USB keyboard, which makes it (almost) universal and driverless.
 
 ## Instructions:
-
 * [Hardware](https://github.com/clsergent/USBKeychain/wiki/Hardware)
 * [Software](https://github.com/clsergent/USBKeychain/wiki/Software)
 * [User-guide](https://github.com/clsergent/USBKeychain/wiki/User-guide)
