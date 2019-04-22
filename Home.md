@@ -9,3 +9,5 @@ The USB key has been designed to generate, store, type and delete a password usi
 ## [User-guide](https://github.com/clsergent/USBKeychain/wiki/User-guide)
 
 ## [Hardware](https://github.com/clsergent/USBKeychain/wiki/Hardware)
+
+## [Software](https://github.com/clsergent/USBKeychain/wiki/Software)
