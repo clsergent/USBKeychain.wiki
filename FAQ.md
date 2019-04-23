@@ -7,3 +7,6 @@ The password is stored in plain text in the EEPROM of the Atmel Attiny85 chip. I
 
 ## Is the key password generator secure ?
 No. The seed used to generate the random password is probably not complex enough. You should not rely on this function which is currently just a proof of concept.
+
+## How did you get your USB vendor and product IDs ?
+These IDs are provided along with the v-usb library. It means that they are not unique to this project and can be found while using other devices (probably using v-usb as well).
