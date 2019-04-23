@@ -6,6 +6,9 @@ USBKeychain is an USB key designed to generate, store, type and delete a passwor
 * [Software](https://github.com/clsergent/USBKeychain/wiki/Software)
 * [User-guide](https://github.com/clsergent/USBKeychain/wiki/User-guide)
 
+# Questions :
+See the [FAQ](https://github.com/clsergent/USBKeychain/wiki/FAQ)
+
 ## Credits
 USBKeychain is released under the GNU GPLv3 licence.
 
